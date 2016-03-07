@@ -7,7 +7,7 @@
 
 [Fonctionnement des web-services](https://github.com/NextINpact/LaPresseLibreSDK/wiki/Fonctionnement-des-web-services)
 
-[Configuration du SDK]()
+[Configuration du SDK](https://github.com/NextINpact/LaPresseLibreSDK/wiki/Int%C3%A9gration-et-configuration-du-SDK)
 
 [FAQ](https://github.com/NextINpact/LaPresseLibreSDK/wiki/FAQ)
 
