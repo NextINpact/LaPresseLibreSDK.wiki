@@ -1,5 +1,7 @@
 # Wiki SDK La Presse Libre
 
+![logo](https://github.com/NextINpact/LaPresseLibreSDK/blob/master/logo-lpl.png "Logo LPL")
+
 Ce document a pour but de faciliter votre implémentation du SDK de votre choix au sein de votre solution pour pouvoir communiquer avec la plateforme La Presse Libre. 
 
 ## Implémentation
