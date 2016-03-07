@@ -1,4 +1,4 @@
-# Wiki SDK La Presse Libre
+# Fonctionnement des web services
 
 Ce document a pour but d’expliquer le fonctionnement des web-services aux développeurs partenaires du projet La Presse Libre utilisant cette technologie. Actuellement, trois web-services sont à implémenter dans votre solution pour assurer une bonne communication avec la plateforme La Presse Libre : 
 - Un service de vérification, qui permettra à La Presse Libre de vérifier l’existence d’un compte utilisateur dans la base de données du partenaire. 
