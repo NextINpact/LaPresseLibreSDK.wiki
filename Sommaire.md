@@ -1,5 +1,3 @@
-#Sommaire
-
 [Fonctionnement des web-services](https://github.com/NextINpact/LaPresseLibreSDK/wiki/Fonctionnement-des-web-services)
 
 [FAQ](https://github.com/NextINpact/LaPresseLibreSDK/wiki/FAQ)
