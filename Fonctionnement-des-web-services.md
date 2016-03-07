@@ -52,7 +52,9 @@ Pour des raisons de sécurités supplémentaires, lorsque le body des requêtes 
 Ce service a pour but de récupérer des informations utilisateur sur une plateforme partenaire à partir de paramètres fournis par LPL.
 
 _URL d’appel_ : https://<nom_de_domaine_partenaire>/ws/verification ?crd=<credentials>
+
 _Type de requête HTTP_ : GET
+
 _Modèle de données_ : Ces modèles vous seront fournis avec le SDK
 
 #### Paramètres d'entrée
@@ -121,7 +123,9 @@ Cas n°2 : le compte n’existe pas
 Ce service a pour but de fournir des informations concernant un utilisateur à la plateforme partenaire pour qu’elle puisse lui créer un compte et propager son abonnement. À noter que l’appel de ce service est fait après que l’utilisateur ait composé son abonnement et qu’il ait relié ses comptes partenaires. Les données d’entrée fournies par LPL seront sérialisées en JSON dans le body de la requête.
 
 _URL d’appel_ : https://<nom_de_domaine_partenaire>/ws/creationCompte
+
 _Type de requête HTTP_ : POST
+
 _Modèle de données_ : Ces modèles vous seront fournis avec le SDK
 
 Ce web service sera appelé uniquement si la vérification n’a pas abouti et que l’utilisateur n’a pas lié ses comptes manuellement.
@@ -192,7 +196,9 @@ Cas n°2 : échec de l'opération
 Ce service a pour but de mettre à jour les comptes utilisateurs sur les plateformes partenaire pour la propagation de l’abonnement à partir des paramètres fournis par LPL. Ce service sera exécuté après la validation du paiement de l’utilisateur et lors de la reconduite ou de l’annulation d’un abonnement. Les données d’entrées fournies par LPL seront sérialisées en JSON dans le body de la requête.
 
 _URL d’appel_ : https://<nom_de_domaine_partenaire>/ws/majCompte
+
 _Type de requête HTTP_ : PUT
+
 _Modèle de données_ : Ces modèles vous seront fournis avec le SDK
 
 #### Paramètres d'entrée
@@ -267,3 +273,4 @@ Comme cité plus haut, il y a plusieurs cas d’utilisation du web service de mi
 - Lorsque l’utilisateur ne souhaite pas renouveler son abonnement : le partenaire recevra en paramètre de la requête le statut 4 et devra alors résilié l’abonnement. Dans ce cas, l’utilisateur doit avoir accès à son abonnement jusqu’à la date d’expiration de l’abonnement.
 - Lorsque l’utilisateur souhaite annuler immédiatement son abonnement : le partenaire recevra en paramètre de la requête le statut 5 et devra alors annuler l’abonnement. Il est important que l’annulation de l’abonnement prenne effet immédiatement après la réception de la requête.
 - Lorsque l’utilisateur souhaite se faire rembourser son abonnement : le partenaire recevra en paramètre de la requête le statut 7 et devra alors annuler l’abonnement. Il est important que l’annulation de l’abonnement prenne effet immédiatement après la réception de la requête.
+
