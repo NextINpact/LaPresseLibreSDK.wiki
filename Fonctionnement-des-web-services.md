@@ -2,7 +2,10 @@
 
 ![logo](https://github.com/NextINpact/LaPresseLibreSDK/blob/master/logo-lpl.png "Logo LPL")
 
-Ce document a pour but de faciliter votre implémentation du SDK de votre choix au sein de votre solution pour pouvoir communiquer avec la plateforme La Presse Libre. 
+Ce document a pour but d’expliquer le fonctionnement des web-services aux développeurs partenaires du projet La Presse Libre utilisant cette technologie. Actuellement, trois web-services sont à implémenter dans votre solution pour assurer une bonne communication avec la plateforme La Presse Libre : 
+- Un service de vérification, qui permettra à La Presse Libre de vérifier l’existence d’un compte utilisateur dans la base de données du partenaire. 
+- Un service de création de compte, qui permettra de propager un nouveau compte créé sur La Presse Libre dans la base de données partenaire.
+- Un service de mise à jour de compte, qui permettra de mettre à jour un compte utilisateur (abonnement / reconduite de l’abonnement ou informations personnelles) sur la plateforme partenaire. 
 
 ## Implémentation
 ### Démarrage
