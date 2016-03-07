@@ -1,1 +1,2 @@
-Welcome to the LaPresseLibreSDK wiki!
+
+[FAQ](https://github.com/NextINpact/LaPresseLibreSDK/wiki/FAQ)
