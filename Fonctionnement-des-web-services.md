@@ -141,7 +141,7 @@ Ce web service sera appelé uniquement si la vérification n’a pas abouti et q
 | DateExpiration   | Date : format ISO 8601 | Date d’expiration de l’abonnement : Représente la date à laquelle l’abonnement prend fin                                                                                | Oui    |
 | Tarif            | Double (ex : 3.50)     | Tarif de l’abonnement spécifique au partenaire                                                                                                                          | Oui    |
 | CodeUtilisateur  | String                 | Identifiant utilisateur unique : Permet aux partenaires d’identifier un utilisateur LPL sur la plateforme d’administration et d’accéder à son historique de transaction | Oui    |
-| Statut           | Int32                  | Statut de l’abonnement                                                                                                                                                  | Oui    |
+| Statut           | Int32                  | [Statut de l'abonnement](https://github.com/NextINpact/LaPresseLibreSDK/wiki/Fonctionnement-des-web-services#statut-de-labonnement)                                                                                                                                                  | Oui    |
 
 Encore une fois, il est primordial de stocker le code utilisateur transmis lors de la création du compte utilisateur côté partenaire pour les futurs appels du web service de mise à jour.
 
@@ -209,7 +209,7 @@ _Modèle de données_ : Ces modèles vous seront fournis avec le SDK
 | DateSouscription | Date : format ISO 8601 | Date de souscription de l’abonnement : Représente la date à laquelle l’abonnement prend effet                                                                           | Oui    |
 | DateExpiration   | Date : format ISO 8601 | Date d’expiration de l’abonnement : Représente la date à laquelle l’abonnement prend fin                                                                                | Oui    |
 | Tarif            | Double (ex : 3.50)     | Tarif de l’abonnement spécifique au partenaire                                                                                                                          | Oui    |
-| Statut           | Int32                  | Statut de l’abonnement                                                                                                                                                  | Oui    |
+| Statut           | Int32                  | [Statut de l'abonnement](https://github.com/NextINpact/LaPresseLibreSDK/wiki/Fonctionnement-des-web-services#statut-de-labonnement)                                                                                                                                                  | Oui    |
 
 Pour ce web service, le partenaire devra s’appuyer sur le code utilisateur pour identifier le compte à mettre à jour. Le code ayant été préalablement stocké en base de données lors de la vérification dans le cas où une correspondance a été trouvée ou lors de la création de compte.
 
@@ -273,4 +273,3 @@ Comme cité plus haut, il y a plusieurs cas d’utilisation du web service de mi
 - Lorsque l’utilisateur ne souhaite pas renouveler son abonnement : le partenaire recevra en paramètre de la requête le statut 4 et devra alors résilié l’abonnement. Dans ce cas, l’utilisateur doit avoir accès à son abonnement jusqu’à la date d’expiration de l’abonnement.
 - Lorsque l’utilisateur souhaite annuler immédiatement son abonnement : le partenaire recevra en paramètre de la requête le statut 5 et devra alors annuler l’abonnement. Il est important que l’annulation de l’abonnement prenne effet immédiatement après la réception de la requête.
 - Lorsque l’utilisateur souhaite se faire rembourser son abonnement : le partenaire recevra en paramètre de la requête le statut 7 et devra alors annuler l’abonnement. Il est important que l’annulation de l’abonnement prenne effet immédiatement après la réception de la requête.
-
