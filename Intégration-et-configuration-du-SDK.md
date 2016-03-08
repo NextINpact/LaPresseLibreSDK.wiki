@@ -59,7 +59,7 @@ try {
 
 **Rappel** : Le SDK NodeJS est compatible avec Node >= **v4.0.x**
 
-Le SDK se base sur actuellement sur Express.js. Si ce n'est pas votre cas, vous devrez modifier le code du SDK afin qu'il s'intègre au mieux à votre solution existante. 
+Le SDK se base actuellement sur Express.js. Si ce n'est pas votre cas, vous devrez modifier le code du SDK afin qu'il s'intègre au mieux à votre solution existante. 
 
 Après avoir vérifier votre infrastructure web, chaque web-service contient une portion de code à modifier. Exemple : 
 
