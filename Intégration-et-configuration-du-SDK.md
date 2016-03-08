@@ -148,7 +148,7 @@ string json = Encrypt.EncryptRJ256(JsonConvert.SerializeObject(model), Config.AE
 
 ## Routage
 
-**IMPORTANT**: Pour accepter les requêtes venant de la plateforme La Presse Libre, il sera nécessaire de vous vous connecter avec un compte gestionnaire à la plateforme de gestion des partenaires à l’adresse suivante : http://lplbackend.azurewebsites.net/ et vous rendre dans la partie « Gestion des informations partenaires » afin d'y configurer les points de terminaisons de vos trois web-services. 
+**IMPORTANT**: Pour accepter les requêtes venant de la plateforme La Presse Libre, il sera nécessaire de vous connecter avec un compte gestionnaire à la plateforme de gestion des partenaires à l’adresse suivante : http://lplbackend.azurewebsites.net/ et vous rendre dans la partie « Gestion des informations partenaires » afin d'y configurer les points de terminaisons de vos trois web-services. 
 
 Pour pouvoir tester le bon fonctionnement de vos web-services, rendez-vous sur l’environnement de test à l’adresse suivante : http://sandboxlpl.azurewebsites.net/
 
