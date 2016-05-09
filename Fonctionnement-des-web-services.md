@@ -50,7 +50,7 @@ Pour des raisons de sécurités supplémentaires, lorsque le body des requêtes 
 ### Web-Service de vérification de comptes existants
 Ce service a pour but de récupérer des informations utilisateur sur une plateforme partenaire à partir de paramètres fournis par LPL.
 
-_URL d’appel_ : https://<nom_de_domaine_partenaire>/ws/verification ?crd=<credentials>
+_URL d’appel_ : https://nom_de_domaine_partenaire/ws/verification ?crd=<credentials>
 
 _Type de requête HTTP_ : GET
 
@@ -121,7 +121,7 @@ Cas n°2 : le compte n’existe pas
 ### Web service de création de comptes
 Ce service a pour but de fournir des informations concernant un utilisateur à la plateforme partenaire pour qu’elle puisse lui créer un compte et propager son abonnement. À noter que l’appel de ce service est fait après que l’utilisateur ait composé son abonnement et qu’il ait relié ses comptes partenaires. Les données d’entrée fournies par LPL seront sérialisées en JSON dans le body de la requête.
 
-_URL d’appel_ : https://<nom_de_domaine_partenaire>/ws/creationCompte
+_URL d’appel_ : https://nom_de_domaine_partenaire/ws/creationCompte
 
 _Type de requête HTTP_ : POST
 
@@ -194,7 +194,7 @@ Cas n°2 : échec de l'opération
 ### Web service de mise à jour de comptes
 Ce service a pour but de mettre à jour les comptes utilisateurs sur les plateformes partenaire pour la propagation de l’abonnement à partir des paramètres fournis par LPL. Ce service sera exécuté après la validation du paiement de l’utilisateur et lors de la reconduite ou de l’annulation d’un abonnement. Les données d’entrées fournies par LPL seront sérialisées en JSON dans le body de la requête.
 
-_URL d’appel_ : https://<nom_de_domaine_partenaire>/ws/majCompte
+_URL d’appel_ : https://nom_de_domaine_partenaire/ws/majCompte
 
 _Type de requête HTTP_ : PUT
 
