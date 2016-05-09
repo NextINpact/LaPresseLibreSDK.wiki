@@ -50,7 +50,7 @@ Pour des raisons de sécurités supplémentaires, lorsque le body des requêtes 
 ### Web-Service de vérification de comptes existants
 Ce service a pour but de récupérer des informations utilisateur sur une plateforme partenaire à partir de paramètres fournis par LPL.
 
-_URL d’appel_ : https://nom_de_domaine_partenaire/ws/verification ?crd=<credentials>
+_URL d’appel_ : https://nom_de_domaine_partenaire/ws/verification ?crd=credentials
 
 _Type de requête HTTP_ : GET
 
@@ -68,10 +68,14 @@ Dans le cas où une correspondance est trouvée côté partenaire, ce dernier de
 Pour des raisons de sécurité, les identifiants ne passent pas en clair dans les paramètres de l’url. Ils ont été préalablement chiffrés côté LPL avec l’algorithme de chiffrement **AES avec une clé de 256 bits puis codé en base64**. La clé de chiffrement et de déchiffrement sera commune aux deux plateformes. Les identifiants après chiffrement ne forment donc qu’un seul paramètre nommé « crd ».  
 
 Exemple :
-https://<nom_de_domaine>/ws/verif?crd=EAAAAN0IgBKpv388vEIGMolrwNM2s/CmbTWzgusRYCCESiu6LjN95xf7ojfJHYQpCAq6G+zKK/WsrNSnKHpyj/tIjwzLJZ5dEcLSxrYNLAjxR/CL"
+```
+https://<nom_de_domaine_partenaire>/ws/verif?crd=EAAAAN0IgBKpv388vEIGMolrwNM2s/CmbTWzgusRYCCESiu6LjN95xf7ojfJHYQpCAq6G+zKK/WsrNSnKHpyj/tIjwzLJZ5dEcLSxrYNLAjxR/CL
+```
 
-Après déchiffrement du paramètre crd nous obtenons la chaine de caractères suivante : {\"Mail\":\"jean.dupont@gmail.com\",\"Password\":\"XXXXXXXXXXXXX\",\"CodeUtilisateur\":\"XXXXXXXXXX\"}
-
+Après déchiffrement du paramètre crd nous obtenons la chaine de caractères suivante : 
+```
+{\"Mail\":\"jean.dupont@gmail.com\",\"Password\":\"XXXXXXXXXXXXX\",\"CodeUtilisateur\":\"XXXXXXXXXX\"}
+```
 Pour pouvoir récupérer les identifiants de l’utilisateur, il suffira d’utiliser une fonction de décodage de structure **JSON**. 
 
 Il existe 3 cas d’utilisation du web service de vérification :
