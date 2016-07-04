@@ -159,4 +159,4 @@ Cette fonctionnalité a pour but de faciliter l’inscription de vos utilisateur
 `https://lapresselibre.fr/inscription-partenaire?user=<infos>&partId=<partId>`
 
 L’URL sera donc composée de deux paramètres, le premier « user » contiendra les informations relatives à l’utilisateur, le second « partId » permettra d’identifier la plateforme partenaire de provenance. 
-Pour des raisons de sécurité des informations utilisateurs, les données seront chiffrées à l’aide d’**AES256 puis encodés en base64**.
+Pour des raisons de sécurité des informations utilisateurs, les données seront chiffrées à l’aide d’**AES128 puis encodés en base64**.
