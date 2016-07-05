@@ -164,8 +164,8 @@ Pour des raisons de sécurité des informations utilisateurs, les données seron
 Voici un descriptif du processus d'inscription LPL depuis une plateforme partenaire : 
 * On génère une url unique pour chaque utilisateur comme décrit ci-dessus
 * Lorsqu'il accède à cette url il y a deux possibilité : 
-* L'identifiant LPL de l'utilisateur est transmis dans l'url ce qui signifie qu'il possède déjà un compte. Il est alors redirigé vers la modal de connexion LPL.
-* L'identifiant LPL de l'utilisateur n'est pas présent dans l'url (null) ce qui signifie qu'il n'a pas de compte. Il est alors redirigé vers la page d'inscription partenaire.
-* Lorsque l'utilisateur s'inscrit via cette procédure, son compte partenaire de provenance est automatiquement lié à son compte LPL. Pour cela, on fait appel au web service de vérification pour transmettre notamment l'identifiant utilisateur LPL que le partenaire doit stocker en base de données. 
+    * L'identifiant LPL de l'utilisateur est transmis dans l'url ce qui signifie qu'il possède déjà un compte. Il est     alors redirigé vers la modal de connexion LPL.
+    * L'identifiant LPL de l'utilisateur n'est pas présent dans l'url (null) ce qui signifie qu'il n'a pas de compte. Il     est alors redirigé vers la page d'inscription partenaire.
+* Lorsque l'utilisateur s'inscrit via cette procédure, son compte partenaire de provenance est automatiquement lié à son compte LPL. Pour cela, un appel au web service de vérification est fait pour vérifier la présence d'un abonnement et pour transmettre l'identifiant utilisateur LPL que le partenaire doit stocker en base de données. 
 
-Remarque: Le fait de s'appuyer sur l'identifiant utilisateur permet de pouvoir l'identifier de manière unique à tout moment même dans le cas ou il aurait changer d'adresse mail ou autre.
+Remarque: Le fait de s'appuyer sur l'identifiant utilisateur permet d'identifier un utilisateur de manière unique à tout moment même dans le cas ou il aurait changer d'adresse mail ou autre.
