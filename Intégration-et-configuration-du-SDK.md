@@ -155,8 +155,17 @@ Pour pouvoir tester le bon fonctionnement de vos web-services, rendez-vous sur l
 
 ## Inscription à La Presse Libre depuis une plateforme partenaire
 
-Cette fonctionnalité a pour but de faciliter l’inscription de vos utilisateurs historiques à la plateforme La Presse Libre depuis votre plateforme. Son fonctionnement est basique : à partir des informations de compte de l’utilisateur (son Email et son Identifiant utilisateur), une Url est générée sous la forme suivante : 
+Cette fonctionnalité a pour but de faciliter l’inscription de vos utilisateurs historiques à la plateforme La Presse Libre depuis votre plateforme. Son fonctionnement est basique : à partir des informations de compte de l’utilisateur (son Email, son nom d'utilisateur et son identifiant utilisateur LPL), une Url est générée sous la forme suivante : 
 `https://lapresselibre.fr/inscription-partenaire?user=<infos>&partId=<partId>`
 
 L’URL sera donc composée de deux paramètres, le premier « user » contiendra les informations relatives à l’utilisateur, le second « partId » permettra d’identifier la plateforme partenaire de provenance. 
 Pour des raisons de sécurité des informations utilisateurs, les données seront chiffrées à l’aide d’**AES128 puis encodés en base64**.
+
+Voici un descriptif du processus d'inscription LPL depuis une plateforme partenaire : 
+* On génère une url unique pour chaque utilisateur comme décrit ci-dessus
+* Lorsqu'il accède à cette url il y a deux possibilité : 
+* L'identifiant LPL de l'utilisateur est transmis dans l'url ce qui signifie qu'il possède déjà un compte. Il est alors redirigé vers la modal de connexion LPL.
+* L'identifiant LPL de l'utilisateur n'est pas présent dans l'url (null) ce qui signifie qu'il n'a pas de compte. Il est alors redirigé vers la page d'inscription partenaire.
+* Lorsque l'utilisateur s'inscrit via cette procédure, son compte partenaire de provenance est automatiquement lié à son compte LPL. Pour cela, on fait appel au web service de vérification pour transmettre notamment l'identifiant utilisateur LPL que le partenaire doit stocker en base de données. 
+
+Remarque: Le fait de s'appuyer sur l'identifiant utilisateur permet de pouvoir l'identifier de manière unique à tout moment même dans le cas ou il aurait changer d'adresse mail ou autre.
