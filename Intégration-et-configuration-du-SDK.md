@@ -155,7 +155,7 @@ Pour pouvoir tester le bon fonctionnement de vos web-services, rendez-vous sur l
 
 ## Inscription à La Presse Libre depuis une plateforme partenaire
 
-Cette fonctionnalité a pour but de faciliter l’inscription de vos utilisateurs historiques à la plateforme La Presse Libre depuis votre plateforme. Son fonctionnement est basique : à partir des informations de compte de l’utilisateur (son Email, son nom d'utilisateur et son identifiant utilisateur La Presse Libre), une Url est générée sous la forme suivante : 
+Cette fonctionnalité a pour but de faciliter l’inscription de vos utilisateurs historiques à la plateforme La Presse Libre depuis votre plateforme. Son fonctionnement est basique : à partir des informations de compte de l’utilisateur (son email, son nom d'utilisateur et son identifiant utilisateur La Presse Libre), une Url est générée sous la forme suivante : 
 `https://lapresselibre.fr/inscription-partenaire?user=<infos>&partId=<partId>`
 
 L’URL sera donc composée de deux paramètres, le premier « user » contiendra les informations relatives à l’utilisateur, le second « partId » permettra d’identifier la plateforme partenaire de provenance. 
