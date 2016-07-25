@@ -22,7 +22,7 @@ Pour sécuriser les connexions entre les différentes plateformes partenaires, i
 Pour vérifier l’identité des plateformes lors d’échange d’informations, des headers supplémentaires seront ajoutés dans chaque requête http. 
 Ils auront pour caractéristiques : 
 
-| Nom de la clé      | Valeur                                                                                                                                   | Description                                                                                                                                                                                  |
+| Nom de la clé      | Type                                                                                                                                   | Description                                                                                                                                                                                  |
 |--------------------|------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | X-PART             | Int32                                                                                                                                    | Code identifiant un partenaire                                                                                                                                                               |
 | X-TS               | Timestamp format Unix : 1425629261 (précision à la seconde)                                                                              | Date et heure d’envoi de la transaction. Permet de limiter les attaques de type « replay »                                                                                                   |
@@ -57,7 +57,7 @@ _Type de requête HTTP_ : GET
 _Modèle de données_ : Ces modèles vous seront fournis avec le SDK
 
 #### Paramètres d'entrée
-| Nom             | Valeur | Description                    | Requis |
+| Nom             | Type   | Description                    | Requis |
 |-----------------|--------|--------------------------------|--------|
 | Mail            | String | Mail de l’utilisateur          | Non    |
 | Password        | String | Mot de passe de l’utilisateur  | Non    |
@@ -84,7 +84,7 @@ Il existe 3 cas d’utilisation du web service de vérification :
 - <credentials> après déchiffrement ne contient qu’un code utilisateur : Dans le cas où l’utilisateur souhaite souscrire un abonnement, il est important de vérifier de nouveau son compte utilisateur lié côté partenaire pour s’assurer qu’il n’a pas souscrit d’abonnement depuis la plateforme partenaire entre temps ou que son abonnement n’a pas expiré ou n’a pas été annulé (pour cause de remboursement par exemple).
 
 #### Paramètres de sortie
-| Nom              | Valeur                                           | Description                                                    | Requis |
+| Nom              | Type                                             | Description                                                    | Requis |
 |------------------|--------------------------------------------------|----------------------------------------------------------------|--------|
 | Mail             | String                                           | Mail de l’utilisateur                                          | Oui    |
 | CodeUtilisateur  | String                                           | Identifiant utilisateur unique                                 | Oui    |
@@ -134,7 +134,7 @@ _Modèle de données_ : Ces modèles vous seront fournis avec le SDK
 Ce web service sera appelé uniquement si la vérification n’a pas abouti et que l’utilisateur n’a pas lié ses comptes manuellement.
 
 #### Paramètres d'entrée
-| Nom              | Valeur                 | Description                                                                                                                                                             | Requis |
+| Nom              | Type                   | Description                                                                                                                                                             | Requis |
 |------------------|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
 | Pseudo           | String                 | Pseudonyme de l’utilisateur                                                                                                                                             | Oui    |
 | Mail             | String                 | Adresse mail de l’utilisateur                                                                                                                                           | Oui    |
@@ -164,9 +164,9 @@ Structure du flux de réponse (JSON)
 ```
 
 #### Paramètres de sortie
-| Nom             | Valeur  | Description                                                                                                                                                             | Requis |
+| Nom             | Type    | Description                                                                                                                                                             | Requis |
 |-----------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
-| IsValid         | Booléen | Spécifie la réussite ou l’échec de la création du compte                                                                                                                | Oui    |
+| IsValid         | Bool    | Spécifie la réussite ou l’échec de la création du compte                                                                                                                | Oui    |
 | PartenaireID    | Int     | Identifiant unique du partenaire correspondant délivré par LPL                                                                                                          | Oui    |
 | CodeUtilisateur | String  | Identifiant utilisateur unique :,Permet aux partenaires d’identifier un utilisateur LPL sur la,plateforme d’administration et d’accéder à son historique de transaction | Oui    |
 | CodeEtat        | Int     | Valeur permettant de signaler le résultat de l’opération  (1 : Succès; 2 : Email déjà existant; 3 : Pseudo déjà existant; 4 : Autre erreur)                     | Oui    |
@@ -205,7 +205,7 @@ _Type de requête HTTP_ : PUT
 _Modèle de données_ : Ces modèles vous seront fournis avec le SDK
 
 #### Paramètres d'entrée
-| Nom              | Valeur                 | Description                                                                                                                                                             | Requis |
+| Nom              | Type                   | Description                                                                                                                                                             | Requis |
 |------------------|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
 | CodeUtilisateur  | String                 | Identifiant utilisateur unique : Permet aux partenaires d’identifier un utilisateur LPL sur la plateforme d’administration et d’accéder à son historique de transaction | Oui    |
 | TypeAbonnement   | String : « mensuel »   | Type d’abonnement rattaché au compte de l’utilisateur                                                                                                                   | Oui    |
@@ -229,9 +229,9 @@ Structure du flux d’envoi (JSON)
 ```
 
 #### Paramètres de sortie
-| Nom             | Valeur  | Description                                                                                                                                                             | Requis |
+| Nom             | Type    | Description                                                                                                                                                             | Requis |
 |-----------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
-| IsValid         | Booléen | Spécifie la réussite ou l’échec de la création du compte                                                                                                                | Oui    |
+| IsValid         | Bool    | Spécifie la réussite ou l’échec de la création du compte                                                                                                                | Oui    |
 | PartenaireID    | Int     | Identifiant unique du partenaire correspondant délivré par LPL                                                                                                          | Oui    |
 | CodeUtilisateur | String  | Identifiant utilisateur unique :,Permet aux partenaires d’identifier un utilisateur LPL sur la,plateforme d’administration et d’accéder à son historique de transaction | Oui    |
 
