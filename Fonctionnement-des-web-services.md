@@ -171,7 +171,7 @@ Structure du flux de réponse (JSON)
 | CodeUtilisateur | String  | Identifiant utilisateur unique :,Permet aux partenaires d’identifier un utilisateur LPL sur la,plateforme d’administration et d’accéder à son historique de transaction | Oui    |
 | CodeEtat        | Int     | Valeur permettant de signaler le résultat de l’opération  (1 : Succès; 2 : Email déjà existant; 3 : Pseudo déjà existant; 4 : Autre erreur)                     | Oui    |
 
-Dans le cas où le compte existe déjà sur la plateforme partenaire, ce dernier devra renvoyer le paramètre IsValid à false et signaler grâce au champ CodeEtat la raison. Ce cas de figure devrait être rare mais peut survenir si l’utilisateur change son adresse mail LPL, qu’il possède déjà un compte avec cette adresse mail sur la plateforme partenaire et qu’il a omis de lier ce compte. De plus, dans le cas où le nom d’utilisateur existe (code 3) par exemple, nous allons générer un nouveau nom d’utilisateur et renvoyer une requête de création.
+Dans le cas où le compte existe déjà sur la plateforme partenaire, ce dernier devra renvoyer le paramètre IsValid à false et signaler grâce au champ CodeEtat la raison. Ce cas de figure devrait être rare mais peut survenir si l’utilisateur change son adresse mail LPL, qu’il possède déjà un compte avec cette adresse mail sur la plateforme partenaire et qu’il a omis de lier ce compte. De plus, dans le cas où le nom d’utilisateur existe (code 3), nous allons générer un nouveau nom d’utilisateur en ajoutant un nombre aléatoire compris entre 0 et 999 à la fin (ex : UserName123) et renvoyer une requête de création. Ce web service sera lancé au maximum 3 fois, si nous obtenons 3 réponses négative la propagation sera stoppée.
 
 Structure du flux de réponse (JSON)
 
