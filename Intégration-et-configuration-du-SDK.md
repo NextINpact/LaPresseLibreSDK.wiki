@@ -2,7 +2,7 @@
 
 **IMPORTANT**: Pour pouvoir communiquer avec la plateforme La Presse Libre, il est nécessaire de configurer le SDK. À la racine du dossier du SDK de votre choix vous trouverez un fichier nommé « Config(.php,.cs,.js) » : chaque attribut de ce fichier doit être mis à jour avec des valeurs de production. 
 
-Pour obtenir ces valeurs de production, veuillez-vous connecter avec un compte gestionnaire à la plateforme de gestion des partenaires à l’adresse suivante : http://lplbackend.azurewebsites.net/ et vous rendre dans la partie « Gestion des informations partenaires ». Vous y trouverez une section pour télécharger les identifiants au format JSON. 
+Pour obtenir ces valeurs de production, veuillez-vous connecter avec un compte gestionnaire à la plateforme de gestion des partenaires à l’adresse suivante : https://partenaire.lapresselibre.fr/ et vous rendre dans la partie « Gestion des informations partenaires ». Vous y trouverez une section pour télécharger les identifiants au format JSON. 
 
 Si vous ne disposez pas encore d’un compte gestionnaire, veuillez-vous rapprocher de l’administration La Presse Libre.
 
