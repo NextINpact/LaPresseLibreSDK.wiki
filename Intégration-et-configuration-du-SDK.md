@@ -165,7 +165,9 @@ Voici un descriptif du processus d'inscription La Presse Libre depuis une platef
 * On génère une url unique pour chaque utilisateur comme décrit ci-dessus
 * Lorsqu'il accède à cette url il y a deux possibilités : 
     * L'identifiant La Presse Libre de l'utilisateur est transmis dans l'url ce qui signifie qu'il possède déjà un compte. Il est alors redirigé vers la modal de connexion La Presse Libre.
-    * L'identifiant La Presse Libre de l'utilisateur n'est pas présent dans l'url (null) ce qui signifie qu'il n'a pas de compte. Il est alors redirigé vers la page d'inscription partenaire.
+    * L'identifiant La Presse Libre de l'utilisateur n'est pas présent dans l'url (null) ce qui signifie qu'il n'a pas de compte. Le système va alors rechercher un compte LPL à partir de l'adresse mail transmise : 
+          * Si un compte est trouvé avec l'adresse mail, l'utilisateur est redirigé vers la modal de connexion. Dans ce cas, un appel au web service de vérification est fait pour vérifier la présence d'un abonnement et pour transmettre l'identifiant utilisateur La Presse Libre que le partenaire doit stocker en base de données.
+          * Si aucune correspondance de compte est trouvé avec l'utilisateur est redirigé vers la page d'inscription partenaire.
 * Lorsque l'utilisateur s'inscrit via cette procédure, son compte partenaire de provenance est automatiquement lié à son compte La Presse Libre. Pour cela, un appel au web service de vérification est fait pour vérifier la présence d'un abonnement et pour transmettre l'identifiant utilisateur La Presse Libre que le partenaire doit stocker en base de données. 
 
 Remarque : Le fait de s'appuyer sur l'identifiant utilisateur permet d'identifier un utilisateur de manière unique à tout moment même dans le cas où il aurait changé d'adresse mail ou autre.
