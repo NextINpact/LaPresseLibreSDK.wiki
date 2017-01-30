@@ -234,6 +234,7 @@ Structure du flux d’envoi (JSON)
 | IsValid         | Bool    | Spécifie la réussite ou l’échec de la création du compte                                                                                                                | Oui    |
 | PartenaireID    | Int     | Identifiant unique du partenaire correspondant délivré par LPL                                                                                                          | Oui    |
 | CodeUtilisateur | String  | Identifiant utilisateur unique :,Permet aux partenaires d’identifier un utilisateur LPL sur la,plateforme d’administration et d’accéder à son historique de transaction | Oui    |
+| CodeEtat | Int | Valeur permettant de signaler le résultat de l’opération (1 : Succès; 2 : Email déjà existant; 3 : Pseudo déjà existant; 4 : Autre erreur) | Oui     |
 
 Structure du flux de réponse (JSON)
 
@@ -243,6 +244,7 @@ Cas n°1 : succès de l'opération
     "IsValid" : true,
     “PartenaireID” : 2,
     "CodeUtilisateur" : "e5016836-dfbe-49e1-82d7-b8ac300da6aa", 
+    "CodeEtat" : 1
 }
 ```
 
@@ -252,6 +254,7 @@ Cas n°2 : échec de l'opération
     "IsValid" : false,
     “PartenaireID” : 2,
     "CodeUtilisateur" : "e5016836-dfbe-49e1-82d7-b8ac300da6aa"
+    "CodeEtat" : 4
 }
 ```
 
