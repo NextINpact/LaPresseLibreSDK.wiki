@@ -9,5 +9,7 @@
 
 [Configuration du SDK](https://github.com/NextINpact/LaPresseLibreSDK/wiki/Int%C3%A9gration-et-configuration-du-SDK)
 
+[Liaison de compte utilisateur par redirection](https://github.com/NextINpact/LaPresseLibreSDK/wiki/Liaison-de-compte-utilisateur-par-redirection)
+
 [FAQ](https://github.com/NextINpact/LaPresseLibreSDK/wiki/FAQ)
 
