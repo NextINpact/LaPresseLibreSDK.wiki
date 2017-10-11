@@ -1,8 +1,10 @@
 ### Généralité
 Exemple d’url reçu par le partenaire 
+
 https://{url}?lpluser=QILPRNYciR/IIGAW5oPTGfFmFLAnQxK4b+MUsYDag6Kpbr0ojXoASQv8wjj6fc
 
-Exemple d’url de retour LPL https://beta.lapresselibre.fr/manage/link-result?lpl=syC5SnQugMsW4A0FKydq0bh3UwIGwtg8WdxZj6LD4hOZLHiJ2gOZoAeLuj8TeEmLs3Z4/LAl6P5/HI3be4t3AQ==&part=4
+Exemple d’url de retour LPL 
+https://beta.lapresselibre.fr/manage/link-result?lpl=syC5SnQugMsW4A0FKydq0bh3UwIGwtg8WdxZj6LD4hOZLHiJ2gOZoAeLuj8TeEmLs3Z4/LAl6P5/HI3be4t3AQ==&part=4
 
 Voici les valeurs possible pour le statut
 - 1 = ok
@@ -13,6 +15,7 @@ Voici les valeurs possible pour le statut
 Le partenaire devra fournir une url de redirection à La Presse Libre qui sera déclenchée lorsque l'utilisateur fera une demande de liaison de compte. 
 
 Lors d'une demande de liaison de compte le partenaire recevra l'url suivante :
+
 https://{url}?lpluser=QILPRNYciR/IIGAW5oPTGfFmFLAnQxK4b+MUsYDag6Kpbr0ojXoASQv8wjj6fc
 
 Le paramètre "lpluser" représente l'ID LPL de l'utilisateur qui souhaite lier son compte. 
