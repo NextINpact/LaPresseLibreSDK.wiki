@@ -28,12 +28,9 @@ Le partenaire devra ensuite vérifier les identifiants utilisateur. Il devra ég
 
 En cas de conflit, le partenaire devra rediriger l'utilisateur vers l'url fournie par LPL avec les paramètres :
 
-- "lpl" : composé de l'ID LPL et du statut (dont la valeur sera "3" dans ce cas-là) 
+- "lpl" : composé de l'ID LPL et du statut (dont la valeur sera "3" dans ce cas-là). Ce paramètre sera ensuite chiffré en AES puis codé en base64.
 
 Exemple : { Guid: xxxx, statut: 1 } 
-
-Ce paramètre sera ensuite chiffré en AES puis codé en base64 
-
 
 - "part" : qui représente le code du partenaire
 
