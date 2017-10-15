@@ -24,7 +24,7 @@ Il est chiffré en AES256 puis codé en base64 en reprenant la méthode de chiff
 
 Cette url de redirection doit mener vers une page permettant à l'utilisateur de saisir ses identifiants. Ainsi le partenaire pourra récupérer l'ensemble des informations nécessaires à la liaison du compte : l'ID LPL déchiffré à l'aide de la clès AES fournie par LPL, l'adresse mail et le mot de passe utilisateur.
 
-Le partenaire doit ensuite vérifier les identifiants utilisateur. Il doit également vérifier que l'id utilisateur reçu n'est pas déjà présent en base pour éviter les conflits entre comptes utilisateurs.
+Après avoir vérifié les identifiants utilisateur, le partenaire doit vérifier que l'id utilisateur reçu n'est pas déjà présent en base pour éviter les conflits entre comptes utilisateurs.
 
 En cas de conflit, le partenaire doit rediriger l'utilisateur vers l'url fournie par LPL avec les paramètres :
 
